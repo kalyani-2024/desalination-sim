@@ -1,0 +1,18 @@
+# UAE Desalination RL Simulation — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core RL
+stable-baselines3[extra]>=2.3.0   # PPO, SAC, VecNormalize
+gymnasium>=0.29.0                  # OpenAI Gymnasium (Env API)
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0                   # NASA POWER API calls
+
+# Visualisation
+matplotlib>=3.8.0
+
+# Optional — useful in VS Code Jupyter notebooks
+# jupyter
+# ipykernel
